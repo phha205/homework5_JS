@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Quản lý tuyển sinh</h2>
+    <input type="number"
+    id="diemChuan"
+    placeholder="Nhập Điểm Chuẩn">
+    <select id="khuVuc">
+    <option value="">Chọn khu vực</option>
+    <option value="A">A</option>
+    <option value="B">B</option>
+    <option value="C">C</option>
+    </select>
+    <select id="doiTuong">
+    <option value="">Chọn đối tượng</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    </select>
+    <br> <br>
+    <input type="number"
+    id="mon_1"
+    placeholder="Điểm Môn Thứ 1">
+    <input type="number"
+    id="mon_2"
+    placeholder="Điểm Môn Thứ 2">
+    <input type="number"
+    id="mon_3"
+    placeholder="Điểm Môn Thứ 3">
+    <br> <br>
+    <button onclick="tinhKetQua()">Kết Quả</button>
+    <div id="ketQua"></div>
+    <script src="./index.js"></script>
+</body>
+</html>

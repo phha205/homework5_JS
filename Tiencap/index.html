@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Tính tiền cáp</h2>
+    <div>
+      <select id="loai_KH">
+        <option value="">Chọn loại khách hàng</option>
+        <option value="A">Nhà dân</option>
+        <option value="B">Doanh nghiệp</option>
+      </select>
+    </div>
+    <div>
+        <input type="text"
+        id="ma_KH"
+        placeholder="Nhập mã khách hàng">
+    </div>
+    <div id="so_KetNoi" class="hidden">
+      <input  type="number" 
+      id="ket_Noi"
+      placeholder="Nhập số kết nối">
+    </div>
+    <div>
+        <input type="number"
+        id="so_Kenh"
+        placeholder="Số kênh cao cấp">
+    </div>
+    <br> 
+    <button onclick="tinhTienCap()">
+        Tính tiền cáp
+    </button>
+    <br> 
+    <div id="ketQua"></div>
+    <script src="./index.js"></script>
+</body>
+</html>
